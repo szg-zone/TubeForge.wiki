@@ -43,3 +43,107 @@ TubeForge uses a **2-tier architecture**:
 - **AI Services:** NVIDIA API (text), Picsart API (images)  
 
 User → Vercel (Frontend) → Railway (Backend) → AI APIs
+
+
+---
+
+## 🧰 Tech Stack
+
+- **Backend:** Java 17, Spring Boot  
+- **Frontend:** HTML, CSS, JavaScript  
+- **AI:** NVIDIA (Qwen model), Picsart API  
+- **Deployment:** Vercel + Railway  
+- **Build:** Maven  
+
+---
+
+## 📚 Documentation
+
+Explore detailed documentation below:
+
+### 🔹 Getting Started
+- [Installation Guide](Getting-Started)
+- [Environment Setup](Environment-Setup)
+
+### 🔹 Core System
+- [Architecture](Architecture)
+- [API Reference](API-Reference)
+- [Project Structure](Project-Structure)
+
+### 🔹 Features
+- [Idea Generator](Idea-Generator)
+- [Title Generator](Title-Generator)
+- [Script Generator](Script-Generator)
+- [Thumbnail Generator](Thumbnail-Generator)
+- [Image Generator](Image-Generator)
+
+### 🔹 System Features
+- [Membership System](Membership-System)
+- [Payment Flow](Payment-System)
+- [Authentication](Authentication)
+
+### 🔹 Deployment
+- [Deploy on Railway](Deployment-Railway)
+- [Deploy on Vercel](Deployment-Vercel)
+
+---
+
+## 🛠 Development Philosophy
+
+TubeForge is built around one core idea:
+
+> **Design the workflow, not just the features.**
+
+Instead of isolated tools, the system focuses on:
+- Structured content creation
+- Seamless data flow between steps
+- Real-world usability for creators
+
+---
+
+## 🚧 Roadmap
+
+- [ ] Database integration (replace local storage)  
+- [ ] Real payment verification  
+- [ ] YouTube API integration  
+- [ ] Saved content/history  
+- [ ] Multi-user collaboration  
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions!
+
+1. Fork the repository  
+2. Create a feature branch  
+3. Submit a pull request  
+
+See → [Contributing Guide](Contributing)
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+## 👨‍💻 Team
+
+Built as part of a Java project by:
+
+- Your Name  
+- Teammate 1  
+- Teammate 2  
+
+---
+
+## 🙌 Acknowledgements
+
+- NVIDIA (AI support)  
+- Picsart API (image generation)  
+
+---
+
+**TubeForge — Create without limits.**
