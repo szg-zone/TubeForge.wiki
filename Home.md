@@ -129,16 +129,6 @@ This project is licensed under the **MIT License**.
 
 ---
 
-## 👨‍💻 Team
-
-Built as part of a Java project by:
-
-- Your Name  
-- Teammate 1  
-- Teammate 2  
-
----
-
 ## 🙌 Acknowledgements
 
 - NVIDIA (AI support)  
